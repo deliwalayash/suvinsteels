@@ -396,11 +396,34 @@ h1, h2, h3, h4, h5, h6,
     justify-content: center;
 }
 
-/*** Premium Sticky Bottom Split Action Bar (Call Now & WhatsApp) ***/
-body {
-    padding-bottom: 58px; /* Offset for sticky bottom action bar */
+/*** WhatsApp Floating Button (Website / Desktop View) ***/
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
 }
 
+.whatsapp-float:hover {
+    transform: scale(1.12);
+}
+
+.whatsapp-float img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+}
+
+/*** Sticky Bottom Split Action Bar (Mobile View Only) ***/
 .fixed-bottom-action-bar {
     position: fixed;
     bottom: 0;
@@ -408,7 +431,6 @@ body {
     right: 0;
     width: 100%;
     z-index: 99999;
-    display: flex;
     align-items: stretch;
     box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.25);
     padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -502,8 +524,8 @@ body {
 .back-to-top {
     position: fixed;
     display: none;
-    right: 20px;
-    bottom: 78px;
+    right: 25px;
+    bottom: 105px;
     z-index: 998;
     width: 42px;
     height: 42px;
@@ -530,8 +552,12 @@ body {
     cursor: pointer;
 }
 
-/*** Responsive Adjustments ***/
+/*** Responsive Adjustments: Mobile vs Desktop ***/
 @media (max-width: 991.98px) {
+    body {
+        padding-bottom: 58px; /* Offset for sticky bottom action bar on mobile */
+    }
+
     .navbar .navbar-nav .nav-link {
         margin: 0;
         padding: 10px 0;
@@ -545,5 +571,16 @@ body {
     
     .hero-title {
         font-size: 2.2rem;
+    }
+
+    .back-to-top {
+        right: 18px;
+        bottom: 78px;
+    }
+}
+
+@media (min-width: 992px) {
+    body {
+        padding-bottom: 0;
     }
 }

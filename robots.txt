@@ -1,0 +1,6 @@
+# robots.txt for Suvin Steels
+User-agent: *
+Allow: /
+
+# Sitemap URL
+Sitemap: https://suvinsteels.com/sitemap.xml

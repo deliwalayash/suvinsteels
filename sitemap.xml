@@ -6,19 +6,19 @@
   
   <!-- Primary Pages -->
   <url>
-    <loc>https://suvinsteels.com/</loc>
+    <loc>https://suvinsteels.vercel.app/</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/sitemap.html</loc>
+    <loc>https://suvinsteels.vercel.app/sitemap.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/index.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/index.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -26,55 +26,55 @@
 
   <!-- Dedicated Product Pages -->
   <url>
-    <loc>https://suvinsteels.com/products/tmt-bars.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/tmt-bars.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/ms-angles.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/ms-angles.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/ms-channels.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/ms-channels.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/ms-beams.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/ms-beams.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/hr-sheets-plates.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/hr-sheets-plates.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/chequered-plates.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/chequered-plates.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/flat-round-bars.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/flat-round-bars.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/t-sections.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/t-sections.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/products/hr-cr-coils.html</loc>
+    <loc>https://suvinsteels.vercel.app/products/hr-cr-coils.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -82,13 +82,13 @@
 
   <!-- Technical Guides & Calculators -->
   <url>
-    <loc>https://suvinsteels.com/guides/steel-weight-charts.html</loc>
+    <loc>https://suvinsteels.vercel.app/guides/steel-weight-charts.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/guides/slab-steel-calculation.html</loc>
+    <loc>https://suvinsteels.vercel.app/guides/slab-steel-calculation.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -96,61 +96,61 @@
 
   <!-- Regional Supplier Locations -->
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/ahmedabad.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/ahmedabad.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/sanand.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/sanand.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/surat.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/surat.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/vadodara.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/vadodara.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/dahej.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/dahej.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/ankleshwar.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/ankleshwar.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/bharuch.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/bharuch.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/vapi.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/vapi.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/jamnagar.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/jamnagar.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://suvinsteels.com/steel-suppliers/silvassa.html</loc>
+    <loc>https://suvinsteels.vercel.app/steel-suppliers/silvassa.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

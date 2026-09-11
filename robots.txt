@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap URL
-Sitemap: https://suvinsteels.com/sitemap.xml
+Sitemap: https://suvinsteels.vercel.app/sitemap.xml

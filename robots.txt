@@ -1,6 +1,7 @@
 # robots.txt for Suvin Steels
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 # Sitemap URL
 Sitemap: https://suvinsteels.vercel.app/sitemap.xml

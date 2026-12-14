@@ -13,6 +13,11 @@
     --font-body: 'Plus Jakarta Sans', sans-serif;
 }
 
+html,
+body {
+    overflow-x: clip;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -21,7 +26,6 @@ body {
     font-family: var(--font-body);
     color: #334155;
     background-color: #FFFFFF;
-    overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -127,17 +131,23 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .navbar .navbar-brand {
-    padding: 6px 0;
+    padding: 4px 0;
+    flex-shrink: 0;
 }
 
 .navbar .navbar-nav .nav-link {
-    margin: 0 14px;
-    padding: 10px 0;
+    margin: 0 12px;
+    padding: 8px 0;
     color: var(--dark);
-    font-size: 16px;
+    font-size: 15.5px;
     font-weight: 600;
     position: relative;
     transition: color 0.2s ease;
+    white-space: nowrap;
+}
+
+.navbar .btn {
+    white-space: nowrap;
 }
 
 .navbar .navbar-nav .nav-link:hover,
@@ -145,7 +155,7 @@ h1, h2, h3, h4, h5, h6,
     color: var(--primary) !important;
 }
 
-.navbar .navbar-nav .nav-link::after {
+.navbar .navbar-nav .nav-link:not(.dropdown-toggle)::after {
     content: "";
     position: absolute;
     bottom: 2px;
@@ -156,9 +166,20 @@ h1, h2, h3, h4, h5, h6,
     transition: width 0.3s ease;
 }
 
-.navbar .navbar-nav .nav-link:hover::after,
-.navbar .navbar-nav .nav-link.active::after {
+.navbar .navbar-nav .nav-link:not(.dropdown-toggle):hover::after,
+.navbar .navbar-nav .nav-link:not(.dropdown-toggle).active::after {
     width: 100%;
+}
+
+.navbar .navbar-nav .nav-link.dropdown-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.navbar .navbar-nav .nav-link.dropdown-toggle::after {
+    vertical-align: middle;
+    margin-left: 2px;
 }
 
 /*** Rate List Marquee ***/
@@ -190,7 +211,7 @@ h1, h2, h3, h4, h5, h6,
 /*** Hero Section ***/
 .hero-section {
     background: linear-gradient(135deg, #081426 0%, #0F2744 50%, #07152B 100%);
-    min-height: 560px;
+    min-height: auto;
     display: flex;
     align-items: center;
 }
@@ -212,13 +233,18 @@ h1, h2, h3, h4, h5, h6,
     color: #FFFFFF;
     font-size: 13px;
     font-weight: 600;
-    padding: 6px 16px;
+    padding: 6px 14px;
     border-radius: 30px;
 }
 
 .hero-title {
-    font-size: clamp(2.2rem, 4.5vw, 3.5rem);
-    line-height: 1.18;
+    font-size: clamp(1.9rem, 3.2vw, 3.15rem);
+    line-height: 1.15;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    line-height: 1.6;
 }
 
 .text-gradient {
@@ -227,29 +253,42 @@ h1, h2, h3, h4, h5, h6,
     -webkit-text-fill-color: transparent;
 }
 
-.hero-floating-card {
-    position: absolute;
-    z-index: 2;
-    backdrop-filter: blur(12px);
-    background: rgba(10, 25, 47, 0.88) !important;
-}
-
-.hero-floating-card.top-card {
-    top: 25px;
-    left: -20px;
-}
-
-.hero-floating-card.bottom-card {
-    bottom: 25px;
-    right: -20px;
+.hero-image-wrapper {
+    max-width: 620px;
+    width: 100%;
 }
 
 .hero-main-img {
+    max-height: clamp(290px, calc(100vh - 250px), 470px);
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
     transition: transform 0.4s ease;
 }
 
 .hero-main-img:hover {
     transform: scale(1.02);
+}
+
+.hero-badge-card {
+    backdrop-filter: blur(12px);
+    background: rgba(10, 25, 47, 0.88);
+}
+
+.hero-badge-title {
+    font-size: 13px;
+    line-height: 1.25;
+}
+
+.hero-badge-sub {
+    font-size: 11.5px;
+    line-height: 1.25;
+}
+
+.btn-hero {
+    font-size: 15px;
 }
 
 /*** Stats Strip ***/
@@ -376,6 +415,18 @@ h1, h2, h3, h4, h5, h6,
     bottom: 20px;
     left: 20px;
     min-width: 160px;
+}
+
+.partner-photo-wrap {
+    max-width: 230px;
+    aspect-ratio: 3 / 4;
+}
+
+.partner-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 10%;
 }
 
 /*** Contact Cards ***/
@@ -552,7 +603,101 @@ h1, h2, h3, h4, h5, h6,
     cursor: pointer;
 }
 
-/*** Responsive Adjustments: Mobile vs Desktop ***/
+/*** Responsive Adjustments: Laptops (13.3" / 15.6"), Tablets & Mobile ***/
+
+/* 13.3" & 14" Laptops (992px - 1399px) */
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .brand-badge {
+        width: 38px;
+        height: 38px;
+    }
+
+    .brand-title {
+        font-size: 20px;
+    }
+
+    .brand-tagline {
+        font-size: 9.5px;
+    }
+
+    .navbar .navbar-nav .nav-link {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .navbar .btn {
+        font-size: 13.5px;
+        padding: 6px 12px !important;
+    }
+
+    .hero-section {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }
+
+    .hero-title {
+        font-size: clamp(1.75rem, 2.8vw, 2.45rem);
+    }
+
+    .hero-subtitle {
+        font-size: 0.94rem;
+        line-height: 1.5;
+    }
+
+    .hero-features-list {
+        font-size: 0.88rem;
+    }
+
+    .btn-hero {
+        font-size: 13.5px;
+        padding: 8px 15px !important;
+    }
+
+    .hero-image-wrapper {
+        max-width: 560px;
+    }
+
+    .hero-main-img {
+        max-height: clamp(280px, calc(100vh - 245px), 430px);
+    }
+}
+
+/* Narrow Laptops / Small Desktops (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .navbar .navbar-nav .nav-link {
+        margin: 0 6px;
+        font-size: 13.5px;
+    }
+
+    .navbar .ms-3 {
+        margin-left: 0.5rem !important;
+    }
+
+    .brand-title {
+        font-size: 18px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+}
+
+/* Large Desktops (15.6" HiDPI, 24", 27" monitors >= 1400px) */
+@media (min-width: 1400px) {
+    .hero-subtitle {
+        font-size: 1.125rem;
+    }
+
+    .hero-image-wrapper {
+        max-width: 640px;
+    }
+
+    .hero-main-img {
+        max-height: clamp(360px, calc(100vh - 260px), 490px);
+    }
+}
+
+/* Tablets & Mobile (< 992px) */
 @media (max-width: 991.98px) {
     body {
         padding-bottom: 58px; /* Offset for sticky bottom action bar on mobile */
@@ -562,20 +707,115 @@ h1, h2, h3, h4, h5, h6,
         margin: 0;
         padding: 10px 0;
         border-bottom: 1px solid #F1F5F9;
+        white-space: normal;
     }
-    
+
+    .navbar .navbar-nav .nav-link::after {
+        display: none;
+    }
+
+    .navbar .navbar-nav .nav-link.dropdown-toggle {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
     .hero-section {
-        padding-top: 30px;
-        padding-bottom: 40px;
+        padding-top: 16px !important;
+        padding-bottom: 28px !important;
     }
-    
+
     .hero-title {
-        font-size: 2.2rem;
+        font-size: clamp(1.6rem, 5vw, 2.25rem);
+    }
+
+    .hero-subtitle {
+        font-size: 0.94rem;
+        line-height: 1.5;
+    }
+
+    .hero-image-wrapper {
+        max-width: 540px;
+    }
+
+    .hero-main-img {
+        width: 100%;
+        height: auto;
+        max-height: none;
     }
 
     .back-to-top {
         right: 18px;
         bottom: 78px;
+    }
+}
+
+/* Small Phones (< 576px) */
+@media (max-width: 575.98px) {
+    .brand-badge {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+    }
+
+    .brand-badge i {
+        font-size: 1.25rem !important;
+    }
+
+    .brand-title {
+        font-size: 18px;
+    }
+
+    .brand-tagline {
+        font-size: 9px;
+    }
+
+    .inline-badge {
+        font-size: 11.5px;
+        padding: 5px 12px;
+    }
+
+    .hero-badge-card .icon-box {
+        padding: 6px !important;
+    }
+
+    .hero-badge-title {
+        font-size: 11.5px;
+    }
+
+    .hero-badge-sub {
+        font-size: 10px;
+    }
+
+    .hero-cta-group .btn-hero {
+        width: 100%;
+        font-size: 14.5px;
+        padding: 11px 16px !important;
+    }
+
+    .experience-badge {
+        padding: 10px 14px !important;
+        min-width: 120px;
+        bottom: 10px;
+        left: 10px;
+    }
+
+    .experience-badge .display-5 {
+        font-size: 1.75rem;
+    }
+
+    .experience-badge span {
+        font-size: 0.72rem !important;
+    }
+
+    .map-container,
+    .map-container iframe {
+        min-height: 290px !important;
+    }
+
+    .fixed-bottom-action-bar .action-btn {
+        padding: 13px 10px;
+        font-size: 15px;
     }
 }
 

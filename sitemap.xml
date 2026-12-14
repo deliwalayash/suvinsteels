@@ -18,6 +18,12 @@
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://suvinsteels.vercel.app/blog.html</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://suvinsteels.vercel.app/products/index.html</loc>
     <lastmod>2026-09-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -156,4 +162,10 @@
     <priority>0.85</priority>
   </url>
 
+  <url>
+    <loc>https://suvinsteels.vercel.app/privacy-policy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.60</priority>
+  </url>
 </urlset>

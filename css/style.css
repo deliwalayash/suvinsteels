@@ -208,29 +208,29 @@ h1, h2, h3, h4, h5, h6,
     color: rgba(255, 255, 255, 0.3);
 }
 
-/*** Hero Section ***/
+/*** Hero Section (Light Mode) ***/
 .hero-section {
-    background: linear-gradient(135deg, #081426 0%, #0F2744 50%, #07152B 100%);
+    background: linear-gradient(135deg, #F8FAFC 0%, #EEF4FF 55%, #F1F5F9 100%);
     min-height: auto;
     display: flex;
     align-items: center;
+    border-bottom: 1px solid #E2E8F0;
 }
 
 .hero-bg-overlay {
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 80% 20%, rgba(255, 94, 20, 0.15), transparent 40%),
-                radial-gradient(circle at 10% 80%, rgba(13, 71, 161, 0.25), transparent 50%);
+    background: radial-gradient(circle at 82% 20%, rgba(255, 94, 20, 0.08), transparent 45%),
+                radial-gradient(circle at 12% 85%, rgba(15, 39, 68, 0.06), transparent 50%);
     pointer-events: none;
 }
 
 .inline-badge {
     display: inline-flex;
     align-items: center;
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(8px);
-    color: #FFFFFF;
+    background: #FFF7ED;
+    border: 1px solid rgba(255, 94, 20, 0.25);
+    color: var(--dark);
     font-size: 13px;
     font-weight: 600;
     padding: 6px 14px;
@@ -238,7 +238,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .hero-title {
-    font-size: clamp(1.9rem, 3.2vw, 3.15rem);
+    color: var(--dark);
+    font-size: clamp(1.9rem, 3.3vw, 3.25rem);
     line-height: 1.15;
 }
 
@@ -248,18 +249,17 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .text-gradient {
-    background: linear-gradient(135deg, #FF7A30 0%, #FF5E14 60%, #FFA066 100%);
+    background: linear-gradient(135deg, #FF7A30 0%, #FF5E14 60%, #E65100 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 .hero-image-wrapper {
-    max-width: 620px;
+    max-width: 580px;
     width: 100%;
 }
 
 .hero-main-img {
-    max-height: clamp(290px, calc(100vh - 250px), 470px);
     width: auto;
     max-width: 100%;
     height: auto;
@@ -273,8 +273,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .hero-badge-card {
-    backdrop-filter: blur(12px);
-    background: rgba(10, 25, 47, 0.88);
+    background: #FFFFFF;
+    border-color: #E2E8F0 !important;
 }
 
 .hero-badge-title {
@@ -658,7 +658,10 @@ h1, h2, h3, h4, h5, h6,
     }
 
     .hero-main-img {
-        max-height: clamp(280px, calc(100vh - 245px), 430px);
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: clamp(290px, calc(100vh - 235px), 430px);
     }
 }
 
@@ -680,6 +683,10 @@ h1, h2, h3, h4, h5, h6,
     .brand-tagline {
         font-size: 9px;
     }
+
+    .hero-image-wrapper {
+        max-width: 480px;
+    }
 }
 
 /* Large Desktops (15.6" HiDPI, 24", 27" monitors >= 1400px) */
@@ -689,11 +696,14 @@ h1, h2, h3, h4, h5, h6,
     }
 
     .hero-image-wrapper {
-        max-width: 640px;
+        max-width: 620px;
     }
 
     .hero-main-img {
-        max-height: clamp(360px, calc(100vh - 260px), 490px);
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: clamp(360px, calc(100vh - 250px), 480px);
     }
 }
 
@@ -721,27 +731,29 @@ h1, h2, h3, h4, h5, h6,
     }
 
     .hero-section {
-        padding-top: 16px !important;
-        padding-bottom: 28px !important;
+        padding-top: 10px !important;
+        padding-bottom: 24px !important;
     }
 
     .hero-title {
-        font-size: clamp(1.6rem, 5vw, 2.25rem);
+        font-size: clamp(1.55rem, 5vw, 2.2rem);
     }
 
     .hero-subtitle {
-        font-size: 0.94rem;
+        font-size: 0.92rem;
         line-height: 1.5;
     }
 
     .hero-image-wrapper {
-        max-width: 540px;
+        max-width: 420px;
     }
 
     .hero-main-img {
-        width: 100%;
+        width: auto;
+        max-width: 100%;
         height: auto;
-        max-height: none;
+        max-height: clamp(280px, calc(100svh - 172px), 440px);
+        object-fit: contain;
     }
 
     .back-to-top {
@@ -770,9 +782,41 @@ h1, h2, h3, h4, h5, h6,
         font-size: 9px;
     }
 
+    .rate-ticker-badge {
+        font-size: 11px;
+        padding: 3px 8px !important;
+    }
+
+    .rate-list {
+        font-size: 12.5px;
+    }
+
     .inline-badge {
-        font-size: 11.5px;
+        font-size: 11px;
         padding: 5px 12px;
+    }
+
+    .hero-section {
+        padding-top: 8px !important;
+    }
+
+    .hero-image-wrapper {
+        max-width: 100%;
+    }
+
+    .hero-main-img {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: clamp(280px, calc(100svh - 172px), 410px);
+    }
+
+    .hero-features-list {
+        font-size: 12.5px;
+    }
+
+    .hero-features-list .fs-5 {
+        font-size: 1rem !important;
     }
 
     .hero-badge-card .icon-box {
@@ -789,8 +833,35 @@ h1, h2, h3, h4, h5, h6,
 
     .hero-cta-group .btn-hero {
         width: 100%;
-        font-size: 14.5px;
-        padding: 11px 16px !important;
+        font-size: 14px;
+        padding: 10px 16px !important;
+    }
+
+    .display-5,
+    .display-6 {
+        font-size: 1.5rem !important;
+    }
+
+    .stats-bar-strip {
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+    }
+
+    .stats-bar-strip p {
+        font-size: 0.78rem;
+    }
+
+    .category-img-box {
+        height: 180px;
+    }
+
+    .product-img-wrapper {
+        height: 165px;
+    }
+
+    .footer {
+        margin-top: 2rem !important;
+        padding-top: 2rem !important;
     }
 
     .experience-badge {

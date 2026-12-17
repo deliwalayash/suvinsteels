@@ -29,13 +29,13 @@
     <meta property="og:title" content="Suvin Steels | Wholesale Iron & Steel Suppliers in Ahmedabad">
     <meta property="og:description" content="Wholesale stockist & distributor of TMT Bars, Structural Steel Angles, Channels, Beams, HR Sheets & Plates in Ahmedabad. Ready stock & reliable delivery.">
     <meta property="og:url" content="https://suvinsteels.vercel.app/">
-    <meta property="og:image" content="img/main-banner.png">
+    <meta property="og:image" content="img/main-banner.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:title" content="Suvin Steels | Iron & Steel Suppliers Ahmedabad">
     <meta property="twitter:description" content="Wholesale stockist & supplier of TMT Bars, MS Angles, Channels, Beams & Plates in Ahmedabad, Gujarat.">
-    <meta property="twitter:image" content="img/main-banner.png">
+    <meta property="twitter:image" content="img/main-banner.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
@@ -44,19 +44,20 @@
     <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
     <link rel="shortcut icon" href="favicon.ico">
 
+    <!-- Preload Critical LCP Hero Image -->
+    <link rel="preload" as="image" href="./img/main-banner-desktop.jpg" media="(min-width: 992px)" fetchpriority="high">
+    <link rel="preload" as="image" href="./img/main-banner.jpg" media="(max-width: 991.98px)" fetchpriority="high">
+
     <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
     <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
 
     <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -73,7 +74,7 @@
       "name": "Suvin Steels",
       "taxID": "24AALFS0036K1Z8",
       "email": "suvinsteels9@gmail.com",
-      "image": "https://suvinsteels.vercel.app/img/main-banner.png",
+      "image": "https://suvinsteels.vercel.app/img/main-banner.jpg",
       "telephone": "+91-9426652456",
       "priceRange": "₹₹",
       "address": {
@@ -103,35 +104,24 @@
 </head>
 
 <body data-bs-spy="scroll" data-bs-target="#navbarCollapse" data-bs-offset="100">
-    <!-- Spinner Start -->
-    <div id="spinner"
-        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" role="status" style="width: 3.5rem; height: 3.5rem;"></div>
-    </div>
-    <!-- Spinner End -->
-
     <!-- Topbar Start -->
     <div class="container-fluid bg-dark text-white-50 px-0 py-2 border-bottom border-secondary border-opacity-25 d-none d-lg-block">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 text-start">
-                    <div class="d-inline-flex align-items-center gap-2 text-white small">
-                        <span><i class="ri-map-pin-2-fill text-primary me-1"></i> B-408, Nirmaan Complex, Opp. Havmor Restaurant, Navrangpura, Ahmedabad</span>
-                    </div>
+            <div class="d-flex justify-content-between align-items-center gap-3">
+                <div class="text-white small text-truncate">
+                    <span><i class="ri-map-pin-2-fill text-primary me-1"></i> B-408, Nirmaan Complex, Opp. Havmor Restaurant, Navrangpura, Ahmedabad</span>
                 </div>
-                <div class="col-lg-7 text-end">
-                    <div class="d-inline-flex align-items-center gap-3 text-white small">
-                        <a href="tel:+919426652456" class="text-white text-decoration-none fw-semibold text-nowrap">
-                            <i class="ri-phone-fill text-primary me-1"></i> +91 9426652456
-                        </a>
-                        <a href="mailto:suvinsteels9@gmail.com" class="text-white text-decoration-none fw-semibold text-nowrap d-none d-xl-inline-flex align-items-center">
-                            <i class="ri-mail-fill text-primary me-1"></i> suvinsteels9@gmail.com
-                        </a>
-                        <a href="https://wa.me/919426652456?text=Hello%20Suvin%20Steels,%20I%20want%20inquiry%20for%20Steel%20Materials" target="_blank" class="text-white text-decoration-none fw-semibold text-nowrap">
-                            <i class="ri-whatsapp-fill text-success me-1"></i> WhatsApp Inquiry
-                        </a>
-                        <span class="badge bg-primary text-white px-2 py-1 text-nowrap"><i class="ri-file-shield-2-line me-1"></i> GSTIN: 24AALFS0036K1Z8</span>
-                    </div>
+                <div class="d-inline-flex align-items-center gap-3 text-white small flex-shrink-0">
+                    <a href="tel:+919426652456" class="text-white text-decoration-none fw-semibold text-nowrap">
+                        <i class="ri-phone-fill text-primary me-1"></i> +91 9426652456
+                    </a>
+                    <a href="mailto:suvinsteels9@gmail.com" class="text-white text-decoration-none fw-semibold text-nowrap d-none d-xl-inline-flex align-items-center">
+                        <i class="ri-mail-fill text-primary me-1"></i> suvinsteels9@gmail.com
+                    </a>
+                    <a href="https://wa.me/919426652456?text=Hello%20Suvin%20Steels,%20I%20want%20inquiry%20for%20Steel%20Materials" target="_blank" class="text-white text-decoration-none fw-semibold text-nowrap">
+                        <i class="ri-whatsapp-fill text-success me-1"></i> WhatsApp Inquiry
+                    </a>
+                    <span class="badge bg-primary text-white px-2 py-1 text-nowrap"><i class="ri-file-shield-2-line me-1"></i> GSTIN: 24AALFS0036K1Z8</span>
                 </div>
             </div>
         </div>
@@ -180,6 +170,14 @@
                 <a href="#why-us" class="nav-item nav-link">Why Choose Us</a>
                 <a href="#contact" class="nav-item nav-link">Contact</a>
             </div>
+            <div class="d-flex d-lg-none px-4 pb-3 gap-2">
+                <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20send%20me%20today's%20steel%20rates" target="_blank" class="btn btn-outline-success btn-sm flex-fill py-2 fw-semibold">
+                    <i class="ri-whatsapp-line me-1"></i> WhatsApp
+                </a>
+                <a href="#contact" class="btn btn-primary btn-sm flex-fill py-2 fw-semibold shadow-sm">
+                    <i class="ri-file-list-3-line me-1"></i> Get Quote
+                </a>
+            </div>
             <div class="d-none d-lg-flex ms-3 gap-2">
                 <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20send%20me%20today's%20steel%20rates" target="_blank" class="btn btn-outline-success btn-sm px-3 py-2 fw-semibold">
                     <i class="ri-whatsapp-line me-1"></i> WhatsApp
@@ -196,8 +194,8 @@
     <section class="rate-list py-2 text-white shadow-inner">
         <div class="container-fluid">
             <div class="d-flex align-items-center overflow-hidden">
-                <div class="rate-ticker-badge d-none d-md-flex align-items-center gap-1 px-3 py-1 bg-primary text-white fw-bold me-2 text-nowrap rounded">
-                    <i class="ri-pulse-fill animate-pulse"></i> LIVE STEEL RATES
+                <div class="rate-ticker-badge d-flex align-items-center gap-1 px-2 px-md-3 py-1 bg-primary text-white fw-bold me-2 text-nowrap rounded">
+                    <i class="ri-pulse-fill animate-pulse"></i> <span class="d-none d-sm-inline">LIVE STEEL</span> RATES
                 </div>
                 <marquee behavior="scroll" direction="left" scrollamount="10" onmouseover="this.stop();" onmouseout="this.start();" class="d-flex align-items-center mb-0">
                     <span class="rate-item"><span class="badge bg-warning text-dark me-2">Rolling Make Rates</span> Angle: ₹55/kg | Channel: ₹55/kg | Plate & Sheet: ₹60/kg | CR Sheets: ₹60/kg | T-Angle: ₹70/kg | Beam: ₹55/kg | Pipe: ₹60/kg | TMT: ₹60/kg</span>
@@ -210,89 +208,92 @@
         </div>
     </section>
 
-    <!-- Hero / Main Section Start -->
-    <section class="hero-section position-relative overflow-hidden py-3 py-lg-4 py-xl-5" id="home">
+    <!-- Hero / Main Section Start (Light Mode) -->
+    <section class="hero-section hero-light position-relative overflow-hidden py-3 py-lg-4" id="home">
         <div class="hero-bg-overlay"></div>
-        <div class="container position-relative py-lg-1 py-xl-2">
+        <div class="container position-relative py-lg-2">
             <div class="row align-items-center gy-3 gy-lg-4">
                 <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
                     <div class="hero-content">
-                        <div class="inline-badge mb-2 mb-xl-3 wow fadeInUp" data-wow-delay="0.1s">
-                            <i class="ri-shield-check-fill text-warning me-1"></i> Wholesale Iron & Steel Suppliers • Ahmedabad
+                        <div class="inline-badge mb-2 mb-xl-3">
+                            <i class="ri-shield-check-fill text-primary me-1"></i> Wholesale Iron & Steel Suppliers • Ahmedabad
                         </div>
-                        <h1 class="hero-title text-white mb-2 mb-xl-3 fw-bold wow fadeInUp" data-wow-delay="0.2s">
+                        <h1 class="hero-title mb-2 mb-xl-3 fw-bold">
                             Structural & Flat <span class="text-gradient">Steel</span> Solutions For Every Project
                         </h1>
-                        <p class="hero-subtitle text-white-50 mb-3 mb-xl-4 wow fadeInUp" data-wow-delay="0.3s">
-                            Stockist and wholesale supplier of <strong>TMT Bars, MS Angles, Channels, Beams, HR Sheets, Plates, and Colour Coated Sheets</strong> in Ahmedabad, Gujarat. Ready stock, IS grade materials, and timely on-site delivery.
+                        <p class="hero-subtitle text-secondary mb-3 mb-xl-4">
+                            Stockist and wholesale supplier of <strong class="text-dark">TMT Bars, MS Angles, Channels, Beams, HR Sheets, Plates, and Colour Coated Sheets</strong> in Ahmedabad, Gujarat. Ready stock, IS grade materials, and timely on-site delivery.
                         </p>
                         
-                        <div class="hero-features-list row g-2 mb-3 mb-xl-4 text-start wow fadeInUp" data-wow-delay="0.4s">
-                            <div class="col-sm-6">
-                                <div class="d-flex align-items-center text-white-50">
-                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2"></i>
+                        <div class="hero-features-list row g-2 mb-3 mb-xl-4 text-start">
+                            <div class="col-6">
+                                <div class="d-flex align-items-center text-dark fw-medium">
+                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2 flex-shrink-0"></i>
                                     <span>Ready Stock in Bulk</span>
                                 </div>
                             </div>
-                            <div class="col-sm-6">
-                                <div class="d-flex align-items-center text-white-50">
-                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2"></i>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center text-dark fw-medium">
+                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2 flex-shrink-0"></i>
                                     <span>IS Standard Steel Material</span>
                                 </div>
                             </div>
-                            <div class="col-sm-6">
-                                <div class="d-flex align-items-center text-white-50">
-                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2"></i>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center text-dark fw-medium">
+                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2 flex-shrink-0"></i>
                                     <span>Competitive Wholesale Rates</span>
                                 </div>
                             </div>
-                            <div class="col-sm-6">
-                                <div class="d-flex align-items-center text-white-50">
-                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2"></i>
+                            <div class="col-6">
+                                <div class="d-flex align-items-center text-dark fw-medium">
+                                    <i class="ri-checkbox-circle-fill text-primary fs-5 me-2 flex-shrink-0"></i>
                                     <span>Timely Dispatch Support</span>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="hero-cta-group d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-xl-3 wow fadeInUp" data-wow-delay="0.5s">
-                            <a href="https://wa.me/919426652456?text=Hello%20Suvin%20Steels,%20I%20am%20looking%20for%20a%20quote%20on%20steel%20products." target="_blank" class="btn btn-success btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill shadow-lg d-inline-flex align-items-center justify-content-center">
+                        <div class="hero-cta-group d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-xl-3">
+                            <a href="https://wa.me/919426652456?text=Hello%20Suvin%20Steels,%20I%20am%20looking%20for%20a%20quote%20on%20steel%20products." target="_blank" class="btn btn-success btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill shadow-sm d-inline-flex align-items-center justify-content-center">
                                 <i class="ri-whatsapp-fill fs-5 me-2"></i> WhatsApp Suvin Steels
                             </a>
-                            <a href="tel:+919426652456" class="btn btn-danger btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill shadow-lg d-inline-flex align-items-center justify-content-center">
+                            <a href="tel:+919426652456" class="btn btn-danger btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill shadow-sm d-inline-flex align-items-center justify-content-center">
                                 <i class="ri-phone-fill fs-5 me-2 animate-wiggle"></i> Call: 9426652456
                             </a>
-                            <a href="#products" class="btn btn-outline-light btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill d-inline-flex align-items-center justify-content-center">
+                            <a href="#products" class="btn btn-outline-dark btn-hero px-3 px-xl-4 py-2 py-xl-3 fw-bold rounded-pill d-inline-flex align-items-center justify-content-center">
                                 <i class="ri-layout-grid-line fs-5 me-2"></i> View Products
                             </a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 order-1 order-lg-2 text-center wow fadeIn" data-wow-delay="0.3s">
+                <div class="col-lg-6 order-1 order-lg-2 text-center">
                     <div class="hero-image-wrapper mx-auto">
-                        <img class="img-fluid rounded-4 hero-main-img shadow-lg" src="./img/main-banner.png" alt="MS Angles, MS Channels, TMT Bars, Steel Plates, Steel Sheets and Colour Coated Sheets">
+                        <picture>
+                            <source media="(min-width: 992px)" srcset="./img/main-banner-desktop.jpg" width="1152" height="864">
+                            <img class="img-fluid rounded-4 hero-main-img shadow-lg border" src="./img/main-banner.jpg" alt="MS Angles, MS Channels, TMT Bars, Steel Plates, Steel Sheets and Colour Coated Sheets" width="864" height="1152" fetchpriority="high" decoding="async">
+                        </picture>
                         <div class="hero-trust-badges row g-2 mt-2 mt-xl-3 text-start">
                             <div class="col-6">
-                                <div class="hero-badge-card shadow-sm text-white p-2 p-xl-3 rounded-3 border border-secondary border-opacity-50 h-100">
+                                <div class="hero-badge-card shadow-sm p-2 p-xl-3 rounded-3 border h-100">
                                     <div class="d-flex align-items-center">
                                         <div class="icon-box bg-primary text-white rounded-circle p-2 me-2 me-xl-3 flex-shrink-0">
                                             <i class="ri-award-fill fs-6 fs-md-5"></i>
                                         </div>
                                         <div class="min-w-0">
-                                            <h6 class="mb-0 text-white fw-bold hero-badge-title">IS Grade Steel</h6>
-                                            <small class="text-white-50 hero-badge-sub d-block">Standard Tested Material</small>
+                                            <h6 class="mb-0 text-dark fw-bold hero-badge-title">IS Grade Steel</h6>
+                                            <small class="text-muted hero-badge-sub d-block">Standard Tested Material</small>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-6">
-                                <div class="hero-badge-card shadow-sm text-white p-2 p-xl-3 rounded-3 border border-secondary border-opacity-50 h-100">
+                                <div class="hero-badge-card shadow-sm p-2 p-xl-3 rounded-3 border h-100">
                                     <div class="d-flex align-items-center">
                                         <div class="icon-box bg-success text-white rounded-circle p-2 me-2 me-xl-3 flex-shrink-0">
                                             <i class="ri-truck-fill fs-6 fs-md-5"></i>
                                         </div>
                                         <div class="min-w-0">
-                                            <h6 class="mb-0 text-white fw-bold hero-badge-title">Prompt Delivery</h6>
-                                            <small class="text-white-50 hero-badge-sub d-block">Across Ahmedabad & Gujarat</small>
+                                            <h6 class="mb-0 text-dark fw-bold hero-badge-title">Prompt Delivery</h6>
+                                            <small class="text-muted hero-badge-sub d-block">Across Ahmedabad & Gujarat</small>
                                         </div>
                                     </div>
                                 </div>
@@ -349,7 +350,7 @@
                 <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="card h-100 border-0 shadow-sm category-highlight-card overflow-hidden">
                         <div class="category-img-box position-relative overflow-hidden">
-                            <img class="img-fluid w-100" src="img/tmt-bars-1.png" alt="TMT Bars Suppliers Ahmedabad">
+                            <img loading="lazy" decoding="async" class="img-fluid w-100" src="img/tmt-bars-1.png" alt="TMT Bars Suppliers Ahmedabad">
                             <span class="category-badge">Primary & Secondary</span>
                         </div>
                         <div class="card-body p-4 text-center">
@@ -364,7 +365,7 @@
                 <div class="col-md-4 wow fadeInUp" data-wow-delay="0.2s">
                     <div class="card h-100 border-0 shadow-sm category-highlight-card overflow-hidden">
                         <div class="category-img-box position-relative overflow-hidden">
-                            <img class="img-fluid w-100" src="img/angle-channel.png" alt="Angles and Channels Suppliers Ahmedabad">
+                            <img loading="lazy" decoding="async" class="img-fluid w-100" src="img/angle-channel.png" alt="Angles and Channels Suppliers Ahmedabad">
                             <span class="category-badge">Structural Steel</span>
                         </div>
                         <div class="card-body p-4 text-center">
@@ -379,7 +380,7 @@
                 <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s">
                     <div class="card h-100 border-0 shadow-sm category-highlight-card overflow-hidden">
                         <div class="category-img-box position-relative overflow-hidden">
-                            <img class="img-fluid w-100" src="img/beam-plate.png" alt="Beams Plates and Sheets Ahmedabad">
+                            <img loading="lazy" decoding="async" class="img-fluid w-100" src="img/beam-plate.png" alt="Beams Plates and Sheets Ahmedabad">
                             <span class="category-badge">Heavy Structural</span>
                         </div>
                         <div class="card-body p-4 text-center">
@@ -410,7 +411,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/tmt-bars.html"><img src="./img/tmt bars.png" alt="Suppliers of TMT Bars Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/tmt-bars.html"><img loading="lazy" decoding="async" src="./img/tmt bars.png" alt="Suppliers of TMT Bars Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-tmt"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/tmt-bars.html" class="text-dark text-decoration-none">TMT Rebars (Fe 500D/550D)</a></h4>
@@ -430,7 +431,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/flat-round-bars.html"><img src="./img/flat-round.png" alt="Flat and Round Bars Supplier Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/flat-round-bars.html"><img loading="lazy" decoding="async" src="./img/flat-round.png" alt="Flat and Round Bars Supplier Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-flat-round"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/flat-round-bars.html" class="text-dark text-decoration-none">Flat & Round Bars</a></h4>
@@ -450,7 +451,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/ms-angles.html"><img src="./img/angles-omsteel.png" alt="Mild Steel Angles Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/ms-angles.html"><img loading="lazy" decoding="async" src="./img/angles-omsteel.png" alt="Mild Steel Angles Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-angle"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/ms-angles.html" class="text-dark text-decoration-none">MS Equal Angles (L-Angle)</a></h4>
@@ -470,7 +471,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/ms-angles.html"><img src="./img/unequal-angle.png" alt="Unequal Angles Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/ms-angles.html"><img loading="lazy" decoding="async" src="./img/unequal-angle.png" alt="Unequal Angles Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-unequal-angle"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/ms-angles.html" class="text-dark text-decoration-none">MS Unequal Angles</a></h4>
@@ -490,7 +491,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/hr-sheets-plates.html"><img src="./img/hr-sheet.png" alt="HR Sheets and Plates Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/hr-sheets-plates.html"><img loading="lazy" decoding="async" src="./img/hr-sheet.png" alt="HR Sheets and Plates Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-hr-sheet"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/hr-sheets-plates.html" class="text-dark text-decoration-none">HR Sheets & Plates</a></h4>
@@ -510,7 +511,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/t-sections.html"><img src="./img/t-angle.png" alt="T Section Steel Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/t-sections.html"><img loading="lazy" decoding="async" src="./img/t-angle.png" alt="T Section Steel Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-t-angle"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/t-sections.html" class="text-dark text-decoration-none">T-Sections & T-Angles</a></h4>
@@ -530,7 +531,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/hr-cr-coils.html"><img src="./img/hr-coil.png" alt="HR Coils and CR Coils Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/hr-cr-coils.html"><img loading="lazy" decoding="async" src="./img/hr-coil.png" alt="HR Coils and CR Coils Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-hr-coil"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/hr-cr-coils.html" class="text-dark text-decoration-none">HR Coils & CR Coils</a></h4>
@@ -550,7 +551,7 @@
                 <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
                     <div class="product-card shadow-sm border rounded-3 p-3 bg-white h-100 d-flex flex-column text-center">
                         <div class="product-img-wrapper overflow-hidden rounded-3 mb-3 position-relative">
-                            <a href="products/chequered-plates.html"><img src="./img/chequerd-plate.png" alt="Chequered Plates Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
+                            <a href="products/chequered-plates.html"><img loading="lazy" decoding="async" src="./img/chequerd-plate.png" alt="Chequered Plates Suppliers Ahmedabad" class="img-fluid cp godown-img"></a>
                             <span class="view-chart-pill" data-bs-toggle="modal" data-bs-target="#modal-chequerd"><i class="ri-table-line me-1"></i> Quick Chart</span>
                         </div>
                         <h4 class="product-title fs-5 fw-bold mb-2"><a href="products/chequered-plates.html" class="text-dark text-decoration-none">MS Chequered Plates</a></h4>
@@ -580,7 +581,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/tmt-bars-weight-list.jpeg" alt="TMT Bars Weight List Chart" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/tmt-bars-weight-list.jpeg" alt="TMT Bars Weight List Chart" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20TMT%20Bars" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -599,7 +600,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/round-bars-weight-list.png" alt="Round Bars Weight List Chart" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/round-bars-weight-list.png" alt="Round Bars Weight List Chart" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20Flat%20and%20Round%20Bars" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -618,7 +619,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/angle-weight-list.png" alt="Angle Weight List Chart" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/angle-weight-list.png" alt="Angle Weight List Chart" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20MS%20Angles" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -637,7 +638,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/unequal-angle-weight-list.png" alt="Unequal Angle Weight List" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/unequal-angle-weight-list.png" alt="Unequal Angle Weight List" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20Unequal%20Angles" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -656,7 +657,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/hrsheet-weight-list.png" alt="HR Sheet Weight Chart" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/hrsheet-weight-list.png" alt="HR Sheet Weight Chart" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20HR%20Sheets" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -675,7 +676,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/t-angle-weight-list.png" alt="T Angle Weight Chart" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/t-angle-weight-list.png" alt="T Angle Weight Chart" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20T%20Sections" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -694,7 +695,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/hr-coil-weight-list.png" alt="HR Coil Weight List" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/hr-coil-weight-list.png" alt="HR Coil Weight List" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20HR%20Coils" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -713,7 +714,7 @@
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body text-center p-4 bg-light">
-                    <img src="./img/chequerd-plate-weight-list.png" alt="Chequerd Plate Weight List" class="img-fluid rounded border shadow-sm">
+                    <img loading="lazy" decoding="async" src="./img/chequerd-plate-weight-list.png" alt="Chequerd Plate Weight List" class="img-fluid rounded border shadow-sm">
                 </div>
                 <div class="modal-footer bg-white">
                     <a href="https://wa.me/919426652456?text=Hi%20Suvin%20Steels,%20Please%20quote%20price%20for%20Chequered%20Plates" target="_blank" class="btn btn-success"><i class="ri-whatsapp-line me-1"></i> Inquire on WhatsApp</a>
@@ -730,7 +731,7 @@
             <div class="row g-4 g-lg-5 align-items-center">
                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
                     <div class="about-img-box position-relative rounded-4 overflow-hidden shadow-lg">
-                        <img class="img-fluid w-100" src="./img/angle-channel-beam-tmt-bar.png" alt="Suvin Steels Products Range Ahmedabad">
+                        <img loading="lazy" decoding="async" class="img-fluid w-100" src="./img/angle-channel-beam-tmt-bar.png" alt="Suvin Steels Products Range Ahmedabad">
                         <div class="experience-badge bg-primary text-white p-4 text-center rounded-3 shadow">
                             <h2 class="display-5 fw-bold mb-0 text-white">35+</h2>
                             <span class="fs-6 text-white text-uppercase fw-semibold">Years of Industry Trust</span>
@@ -802,7 +803,7 @@
                 <div class="row g-4 align-items-center">
                     <div class="col-md-4 col-lg-3 text-center">
                         <div class="partner-photo-wrap mx-auto rounded-4 overflow-hidden shadow-sm border bg-white">
-                            <img src="./img/naresh-deliwala-partner.jpg" alt="Naresh Deliwala - Partner at Suvin Steels, Ahmedabad" class="img-fluid partner-photo">
+                            <img loading="lazy" decoding="async" src="./img/naresh-deliwala-partner.jpg" alt="Naresh Deliwala - Partner at Suvin Steels, Ahmedabad" class="img-fluid partner-photo">
                         </div>
                     </div>
                     <div class="col-md-8 col-lg-9 text-center text-md-start">
@@ -1162,7 +1163,7 @@
 
     <!-- Desktop Floating WhatsApp Button (Visible on Website / Desktop View) -->
     <a href="https://wa.me/919426652456?text=Hello%20Suvin%20Steels,%20I%20am%20interested%20in%20buying%20Steel%20Materials" class="whatsapp-float d-none d-lg-flex" target="_blank" aria-label="Chat with Suvin Steels on WhatsApp">
-        <img src="./img/whatsapp-873316_1280.webp" alt="WhatsApp Suvin Steels">
+        <img loading="lazy" decoding="async" src="./img/whatsapp-873316_1280.webp" alt="WhatsApp Suvin Steels">
     </a>
 
     <!-- Sticky Bottom Quick Action Bar (Mobile View Only) -->
@@ -1181,17 +1182,14 @@
 
     <!-- Back to Top Button -->
     <a href="#home" class="btn btn-primary btn-lg-square rounded-circle back-to-top shadow" aria-label="Back to top">
-        <i class="bi bi-arrow-up"></i>
+        <i class="ri-arrow-up-line fs-5"></i>
     </a>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
+    <!-- JavaScript Libraries (deferred for fast initial render) -->
+    <script defer src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="lib/wow/wow.min.js"></script>
+    <script defer src="lib/easing/easing.min.js"></script>
 
     <!-- Custom Script for Interactive Form and Interactions -->
     <script>
@@ -1220,7 +1218,7 @@
     </script>
 
     <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <script defer src="js/main.js"></script>
 </body>
 
 </html>
